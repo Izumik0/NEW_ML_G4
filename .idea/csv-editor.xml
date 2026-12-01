@@ -38,6 +38,76 @@
             </Attribute>
           </value>
         </entry>
+        <entry key="/results_251126/early_warning_ae64/auc_by_lead_time.csv">
+          <value>
+            <Attribute>
+              <option name="separator" value="," />
+            </Attribute>
+          </value>
+        </entry>
+        <entry key="/results_251126/early_warning_ae64/test_window_predictions.csv">
+          <value>
+            <Attribute>
+              <option name="separator" value="," />
+            </Attribute>
+          </value>
+        </entry>
+        <entry key="/results_251126/early_warning_raw/auc_by_lead_time.csv">
+          <value>
+            <Attribute>
+              <option name="separator" value="," />
+            </Attribute>
+          </value>
+        </entry>
+        <entry key="/results_251126/early_warning_raw/test_window_predictions.csv">
+          <value>
+            <Attribute>
+              <option name="separator" value="," />
+            </Attribute>
+          </value>
+        </entry>
+        <entry key="/results_251126/struc_rec_dih_v4_ae64/token_imbalance.csv">
+          <value>
+            <Attribute>
+              <option name="separator" value="," />
+            </Attribute>
+          </value>
+        </entry>
+        <entry key="/results_251126/struc_rec_dih_v4_raw/predictions.csv">
+          <value>
+            <Attribute>
+              <option name="separator" value="," />
+            </Attribute>
+          </value>
+        </entry>
+        <entry key="/results_291126/early_warning_ae64/auc_by_lead_time.csv">
+          <value>
+            <Attribute>
+              <option name="separator" value="," />
+            </Attribute>
+          </value>
+        </entry>
+        <entry key="/results_291126/early_warning_ae64/test_window_predictions.csv">
+          <value>
+            <Attribute>
+              <option name="separator" value="," />
+            </Attribute>
+          </value>
+        </entry>
+        <entry key="/results_291126/struc_rec_dih_raw_balanced/predictions.csv">
+          <value>
+            <Attribute>
+              <option name="separator" value="," />
+            </Attribute>
+          </value>
+        </entry>
+        <entry key="/results_291126/struc_rec_dih_raw_balanced/token_imbalance.csv">
+          <value>
+            <Attribute>
+              <option name="separator" value="," />
+            </Attribute>
+          </value>
+        </entry>
         <entry key="/results_real/AE_dihedral_261026/dihedral_ae_n_v1/all_runs_streamed/per_run_error_all_latents.csv">
           <value>
             <Attribute>
@@ -102,6 +172,13 @@
           </value>
         </entry>
         <entry key="/struc_rec_dih_test/predictions.csv">
+          <value>
+            <Attribute>
+              <option name="separator" value="," />
+            </Attribute>
+          </value>
+        </entry>
+        <entry key="/struc_rec_dih_test/token_imbalance.csv">
           <value>
             <Attribute>
               <option name="separator" value="," />

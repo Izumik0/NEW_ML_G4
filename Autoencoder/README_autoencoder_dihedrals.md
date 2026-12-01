@@ -55,6 +55,7 @@ One text file per run, for example `dihedrals/<run>/bb_dihedrals.txt`:
        0.00 -129.55   69.93  149.73 -176.51  -76.10  -53.16  ...
       20.00 -174.84   71.41  153.96 -179.85  -85.91  -62.66  ...
 ```
+- IMPORTANT: Input data order of cosinus and sinus is first cos(angels) and ten sin(angels)
 
 - The first line starts with `#` and lists column names, the first being `time`.
 - Every other line is a frame: time in ps, then dihedral angles **in degrees**.

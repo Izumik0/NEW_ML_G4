@@ -17,6 +17,27 @@
             </Attribute>
           </value>
         </entry>
+        <entry key="/early_warning_per_topology/summary.csv">
+          <value>
+            <Attribute>
+              <option name="separator" value="," />
+            </Attribute>
+          </value>
+        </entry>
+        <entry key="/early_warning_per_topology/top_ALL_AE/auc_by_lead_time.csv">
+          <value>
+            <Attribute>
+              <option name="separator" value="," />
+            </Attribute>
+          </value>
+        </entry>
+        <entry key="/early_warning_per_topology/top_ALL_AE/test_window_predictions.csv">
+          <value>
+            <Attribute>
+              <option name="separator" value="," />
+            </Attribute>
+          </value>
+        </entry>
         <entry key="/early_warning_test/auc_by_lead_time.csv">
           <value>
             <Attribute>
@@ -32,6 +53,27 @@
           </value>
         </entry>
         <entry key="/lifetimes_data_simple.csv">
+          <value>
+            <Attribute>
+              <option name="separator" value="," />
+            </Attribute>
+          </value>
+        </entry>
+        <entry key="/r_021226/early_warning_ae64/auc_by_lead_time.csv">
+          <value>
+            <Attribute>
+              <option name="separator" value="," />
+            </Attribute>
+          </value>
+        </entry>
+        <entry key="/r_021226/early_warning_ae64/test_window_predictions.csv">
+          <value>
+            <Attribute>
+              <option name="separator" value="," />
+            </Attribute>
+          </value>
+        </entry>
+        <entry key="/r_021226/struc_rec_dih_ae64/predictions.csv">
           <value>
             <Attribute>
               <option name="separator" value="," />
@@ -165,20 +207,6 @@
           </value>
         </entry>
         <entry key="/results_real/window_sweep_results/predictions_all_windows.csv">
-          <value>
-            <Attribute>
-              <option name="separator" value="," />
-            </Attribute>
-          </value>
-        </entry>
-        <entry key="/struc_rec_dih_test/predictions.csv">
-          <value>
-            <Attribute>
-              <option name="separator" value="," />
-            </Attribute>
-          </value>
-        </entry>
-        <entry key="/struc_rec_dih_test/token_imbalance.csv">
           <value>
             <Attribute>
               <option name="separator" value="," />
